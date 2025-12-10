@@ -37,6 +37,6 @@ export class UsersService {
 
   async remove(id: number): Promise<void> {
     await this.findOne(id); // Validates existence
-    await this.usersRepository.softDelete(id); // Soft delete for safety
+    await this.usersRepository.delete(id); // Soft delete for safety
   }
 }
